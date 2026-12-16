@@ -4,7 +4,7 @@
 
 package:
   name: r-psychometric
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 3af43437f3624069532862c697276b881a7158243aa83dbd9b675d80f87f8fd6
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
